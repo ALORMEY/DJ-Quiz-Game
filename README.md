@@ -1,1 +1,1 @@
-# https://github.com/ALORMEY/DJ-Quiz-Game
+DJ-Quiz-Game
